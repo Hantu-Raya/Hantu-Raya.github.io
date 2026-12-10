@@ -343,25 +343,40 @@ function Upcoming() {
               <p className="upcoming-note">{item.note}</p>
             </div>
             <p>{item.summary}</p>
-            <div className="upcoming-lists">
-              <div>
-                <h4 className="detail-label">{UPCOMING_SECTION.pointsLabel}</h4>
-                <ul className="points">
-                  {item.points.map((point) => (
-                    <li key={point}>{point}</li>
-                  ))}
-                </ul>
+            {item.points || item.planned ? (
+              <div className="upcoming-lists">
+                {item.points ? (
+                  <div>
+                    <h4 className="detail-label">{UPCOMING_SECTION.pointsLabel}</h4>
+                    <ul className="points">
+                      {item.points.map((point) => (
+                        <li key={point}>{point}</li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
+                {item.planned ? (
+                  <div>
+                    <h4 className="detail-label">{UPCOMING_SECTION.plannedLabel}</h4>
+                    <ul className="points">
+                      {item.planned.map((point) => (
+                        <li key={point}>{point}</li>
+                      ))}
+                    </ul>
+                  </div>
+                ) : null}
               </div>
-              <div>
-                <h4 className="detail-label">{UPCOMING_SECTION.plannedLabel}</h4>
-                <ul className="points">
-                  {item.planned.map((point) => (
-                    <li key={point}>{point}</li>
-                  ))}
-                </ul>
+            ) : null}
+            {item.tech ? <TechList items={item.tech} label={`${item.name} technologies`} /> : null}
+            {item.links ? (
+              <div className="actions">
+                {item.links.map((link) => (
+                  <ExternalLink key={link.href} href={link.href}>
+                    {link.label}
+                  </ExternalLink>
+                ))}
               </div>
-            </div>
-            <TechList items={item.tech} label={`${item.name} technologies`} />
+            ) : null}
           </article>
         ))}
       </div>
