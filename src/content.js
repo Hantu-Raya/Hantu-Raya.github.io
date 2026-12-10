@@ -119,8 +119,8 @@ export const GAMEBANANA = {
   profile: "https://gamebanana.com/members/4577138",
   collection: "https://github.com/Hantu-Raya/Deadlock-mods-collection",
   statsDate: "10 December 2026",
-  totalDownloads: 1931009,
-  count: 14,
+  totalDownloads: 1933301,
+  count: 15,
 };
 
 // Published Deadlock mods, highest downloads first.
@@ -318,6 +318,24 @@ export const MODS = [
       width: 960,
       height: 550,
       alt: "A post-game board with six hero portraits per team, rows of exact stats, souls by source, final item icons and a soul lead graph along the bottom.",
+      fit: "cover",
+    },
+  },
+  {
+    id: 731315,
+    name: "Observer Hud",
+    url: "https://gamebanana.com/mods/731315",
+    category: "HUD",
+    summary:
+      "A spectator HUD for community Deadlock tournaments. It shows the crowd control on each player with the seconds left, plus purchases, ultimate cooldowns and objective timers. Event name, teams, logos, bans and series score are set up in game.",
+    downloads: 2292,
+    likes: 17,
+    updated: "2026-12-09",
+    image: {
+      src: "mods/731315.webp",
+      width: 960,
+      height: 512,
+      alt: "A spectated match with a custom top bar showing team names, a series score, debuff timers on hero portraits and a prize pool panel.",
       fit: "cover",
     },
   },
