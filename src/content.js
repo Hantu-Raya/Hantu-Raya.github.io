@@ -118,9 +118,9 @@ export const GAMEBANANA = {
   likesLabel: "likes",
   profile: "https://gamebanana.com/members/4577138",
   collection: "https://github.com/Hantu-Raya/Deadlock-mods-collection",
-  statsDate: "18 October 2026",
-  totalDownloads: 1471225,
-  count: 13,
+  statsDate: "10 December 2026",
+  totalDownloads: 1931009,
+  count: 14,
 };
 
 // Published Deadlock mods, highest downloads first.
@@ -132,9 +132,9 @@ export const MODS = [
     category: "Quality of Life",
     summary:
       "Keeps your passive and active item icons always visible so you can see when cooldowns are ready. It also includes a Custom Passive Builder in the browser and an optional ammo buff notifier.",
-    downloads: 1077784,
-    likes: 78,
-    updated: "2026-10-16",
+    downloads: 1447248,
+    likes: 79,
+    updated: "2026-11-30",
     image: {
       src: "mods/601444.webp",
       width: 757,
@@ -150,32 +150,14 @@ export const MODS = [
     category: "HUD",
     summary:
       "Custom health bar colors for enemies and allies, with an in-game Escape menu editor that has search, live preview and presets saved on your PC.",
-    downloads: 116742,
-    likes: 31,
-    updated: "2026-10-17",
+    downloads: 143413,
+    likes: 38,
+    updated: "2026-11-30",
     image: {
       src: "mods/603113.webp",
       width: 960,
       height: 540,
       alt: "An HP Colors graphic with an Escape menu color editor, a live hero preview, and three inset health bars over Infernus labeled V1, V2 and OLD.",
-      fit: "cover",
-    },
-  },
-  {
-    id: 602711,
-    name: "See Ranks, Stats and See Account ID",
-    url: "https://gamebanana.com/mods/602711",
-    category: "Quality of Life",
-    summary:
-      "Shows stats, favorite heroes and the Steam3 account ID on the profile card, for friends and other players.",
-    downloads: 80259,
-    likes: 34,
-    updated: "2026-10-01",
-    image: {
-      src: "mods/602711.webp",
-      width: 960,
-      height: 606,
-      alt: "A dark stats page with a hero list on the left and ranked combat, survival, damage and economy metrics with percentile labels.",
       fit: "cover",
     },
   },
@@ -186,8 +168,8 @@ export const MODS = [
     category: "HUD",
     summary:
       "HUD timers for the Rejuvenator, bridge buffs, Rift and Urn. You can move them, and one click sends a team chat ping.",
-    downloads: 76623,
-    likes: 39,
+    downloads: 98465,
+    likes: 41,
     updated: "2026-10-11",
     image: {
       src: "mods/606414.webp",
@@ -199,14 +181,14 @@ export const MODS = [
   },
   {
     id: 681028,
-    name: "Show Rank / Lane missing warning (Early ver.)",
+    name: "Show Rank / Lane missing warning",
     url: "https://gamebanana.com/mods/681028",
     category: "Quality of Life",
     summary:
-      "Shows enemies' predicted ranks from the Deadlock API in the top bar. A web merger tool helps when top bar mods conflict.",
-    downloads: 74431,
-    likes: 23,
-    updated: "2026-10-11",
+      "Shows every player's predicted rank from the Deadlock API on the top bar, in the Escape menu and on profile cards. It also marks likely party stacks. A web merger tool helps when top bar mods conflict.",
+    downloads: 89619,
+    likes: 28,
+    updated: "2026-10-30",
     image: {
       src: "mods/681028.webp",
       width: 960,
@@ -216,13 +198,31 @@ export const MODS = [
     },
   },
   {
+    id: 602711,
+    name: "See Ranks, Stats and See Account ID",
+    url: "https://gamebanana.com/mods/602711",
+    category: "Quality of Life",
+    summary:
+      "Shows stats, favorite heroes and the Steam3 account ID on the profile card, for friends and other players.",
+    downloads: 85622,
+    likes: 35,
+    updated: "2026-10-01",
+    image: {
+      src: "mods/602711.webp",
+      width: 960,
+      height: 606,
+      alt: "A dark stats page with a hero list on the left and ranked combat, survival, damage and economy metrics with percentile labels.",
+      fit: "cover",
+    },
+  },
+  {
     id: 609804,
     name: "Fps config For Competitive",
     url: "https://gamebanana.com/mods/609804",
     category: "Quality of Life",
     summary:
       "A gameinfo.gi config that adjusts field of view and raises FPS by changing shadows, decals, physics, particles, HDR, SSAO, fog and more.",
-    downloads: 24047,
+    downloads: 38214,
     likes: 26,
     updated: "2026-02-05",
     image: {
@@ -240,7 +240,7 @@ export const MODS = [
     category: "Quality of Life",
     summary:
       "Sets damage indicator opacity to 35% for the first 9 minutes, then back to 100%.",
-    downloads: 6122,
+    downloads: 6520,
     likes: 7,
     updated: "2026-01-23",
     image: {
@@ -252,12 +252,30 @@ export const MODS = [
     },
   },
   {
+    id: 645020,
+    name: "Unsecure Souls Timer",
+    url: "https://gamebanana.com/mods/645020",
+    category: "Quality of Life",
+    summary:
+      "A timer for how long until your unsecured souls are fully secured. The color changes with how many souls you are holding.",
+    downloads: 4931,
+    likes: 4,
+    updated: "2026-10-18",
+    image: {
+      src: "mods/645020.webp",
+      width: 406,
+      height: 152,
+      alt: "A short HUD strip with a green soul total, a countdown, and a red unsecured souls count.",
+      fit: "contain",
+    },
+  },
+  {
     id: 607559,
     name: "Objective Damage Revealer",
     url: "https://gamebanana.com/mods/607559",
     category: "Quality of Life",
     summary: "Reveals objective damage per player at the end of the game.",
-    downloads: 4384,
+    downloads: 4920,
     likes: 15,
     updated: "2026-01-07",
     image: {
@@ -274,7 +292,7 @@ export const MODS = [
     url: "https://gamebanana.com/mods/607703",
     category: "HUD",
     summary: "Brings back the Recent Purchases list, including the old item icons.",
-    downloads: 3916,
+    downloads: 4408,
     likes: 13,
     updated: "2026-10-01",
     image: {
@@ -286,21 +304,21 @@ export const MODS = [
     },
   },
   {
-    id: 645020,
-    name: "Unsecure Souls Timer",
-    url: "https://gamebanana.com/mods/645020",
-    category: "Quality of Life",
+    id: 739947,
+    name: "Detailed PostGame",
+    url: "https://gamebanana.com/mods/739947",
+    category: "HUD",
     summary:
-      "A timer for how long until your unsecured souls are fully secured. The color changes with how many souls you are holding.",
-    downloads: 3725,
-    likes: 4,
-    updated: "2026-10-18",
+      "Turns the post-game scoreboard into a stats board for all 12 players. It shows exact numbers, where each player's souls came from, damage by type, final items and a soul lead graph with the objectives marked.",
+    downloads: 3076,
+    likes: 11,
+    updated: "2026-12-10",
     image: {
-      src: "mods/645020.webp",
-      width: 406,
-      height: 152,
-      alt: "A short HUD strip with a green soul total, a countdown, and a red unsecured souls count.",
-      fit: "contain",
+      src: "mods/739947.webp",
+      width: 960,
+      height: 550,
+      alt: "A post-game board with six hero portraits per team, rows of exact stats, souls by source, final item icons and a soul lead graph along the bottom.",
+      fit: "cover",
     },
   },
   {
@@ -310,27 +328,10 @@ export const MODS = [
     category: "Sound",
     summary:
       "A Shiv sound pack that brings back the old gun, dash, knife and killing blow sounds, plus voice lines after the ultimate.",
-    downloads: 1638,
+    downloads: 1729,
     likes: 0,
     updated: "2026-03-11",
     image: null,
-  },
-  {
-    id: 618438,
-    name: "Color Blind UI Early ver.",
-    url: "https://gamebanana.com/mods/618438",
-    category: "Accessibility",
-    summary: "An early color blind interface for deuteranopia.",
-    downloads: 958,
-    likes: 5,
-    updated: "2026-10-18",
-    image: {
-      src: "mods/618438.webp",
-      width: 960,
-      height: 600,
-      alt: "A plaza fight with blue and yellow team markers, overhead hero portraits, an Enemy Guardian bar and a circular minimap.",
-      fit: "cover",
-    },
   },
   {
     id: 725013,
@@ -339,15 +340,32 @@ export const MODS = [
     category: "HUD",
     summary:
       "Adds a Feeder Feed tab to the damage report. It shows how many souls each death gave the other team, and who collected them.",
-    downloads: 596,
-    likes: 5,
-    updated: "2026-10-07",
+    downloads: 1694,
+    likes: 7,
+    updated: "2026-11-30",
     image: {
       src: "mods/725013.webp",
       width: 420,
       height: 678,
       alt: "A Feeder Feed panel with donor and recipient rows, death and kill counts, and colored bars for souls given to the other team.",
       fit: "contain",
+    },
+  },
+  {
+    id: 618438,
+    name: "Color Blind UI Early ver.",
+    url: "https://gamebanana.com/mods/618438",
+    category: "Accessibility",
+    summary: "An early color blind interface for deuteranopia.",
+    downloads: 1150,
+    likes: 5,
+    updated: "2026-10-18",
+    image: {
+      src: "mods/618438.webp",
+      width: 960,
+      height: 600,
+      alt: "A plaza fight with blue and yellow team markers, overhead hero portraits, an Enemy Guardian bar and a circular minimap.",
+      fit: "cover",
     },
   },
 ];
@@ -428,9 +446,9 @@ export const OPEN_SOURCE = [
     name: "WinGet manifest for Nativune",
     upstream: { name: "microsoft/winget-pkgs", url: "https://github.com/microsoft/winget-pkgs" },
     kind: "Contribution",
-    status: "PR open",
+    status: "Closed, not merged",
     summary:
-      "Prepared WinGet manifests for Nativune and submitted them to the community package repository. The pull request is still open, so Nativune is not installable through WinGet yet.",
+      "Prepared WinGet manifests for Nativune and submitted them to the community package repository. The pull request was closed as stale without being merged, so Nativune is not installable through WinGet.",
     tech: ["WinGet", "YAML"],
     links: [{ label: "Pull request", href: "https://github.com/microsoft/winget-pkgs/pull/442614" }],
   },
@@ -443,8 +461,17 @@ export const UPCOMING_SECTION = {
   plannedLabel: "Planned",
 };
 
-// Not public yet. No download link.
+// Not public yet. No download link. `points`, `planned`, `tech` and `links` are optional.
 export const UPCOMING = [
+  {
+    id: "night-shift-hackathon",
+    name: "Night Shift Hackathon",
+    status: "Taking part",
+    note: "Submissions close 1 January 2027.",
+    summary:
+      "I am building an entry for the Deadlock Night Shift Hackathon. Details stay private for now.",
+    links: [{ label: "Hackathon page", href: "https://hackathon.dlns.gg/" }],
+  },
   {
     id: "squish",
     name: "Squish",
